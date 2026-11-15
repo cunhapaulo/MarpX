@@ -11,26 +11,79 @@ This is Marp Style 2.0
 **MarpX** is a comprehensive suite of advanced, visually appealing, and highly customizable themes and utilities for [Marp](https://marp.app/), the Markdown presentation ecosystem.  
 Designed for educators, researchers, and professionals, MarpX enables the creation of visually stunning, semantically rich, and accessible presentations with minimal effort.
 
-## A very basic YAML header:
+## A very basic presentation file in MarpX:
 
-```yaml
+```markdown
 ---
-title: How to use MarpX Special Tags
-author: Paulo Cunha
-description: Canonical use of marpx theme
-keywords: [Marp, MarpX, Isaiah Berlin]
+
+title: Presentation title
+author: Author´s name
+description: Description of its contents
+keywords: keyword 1, keyword 2, keyword3
 
 marp: true
-theme: berlin
+theme: church
 transition: fade
 size: 16:9
 lang: en
 math: mathjax
 paginate: true
 
-header: Oxford University.
-footer: "[Back to the Table of Contents](#3)"
+header: Text in headers.
+footer: "[Back to the beginning](#1)"
+
 ---
+
+<!-- _class: title-academic -->
+
+![bg left:33% h:100% saturate:1.1](https://images.pexels.com/photos/32069725/pexels-photo-32069725.jpeg)
+
+<div class="title">Presentation title</strong> </div>
+<div class="subtitle">Presentation subtitle </div>
+<div class="author">Author´s name</div>
+<div class="organization">Organization</div>
+<div class="date">Date and time </div>
+
+---
+
+<!-- _class: title -->
+
+# Presentation Title
+## Presentation Subtitle
+
+---
+
+<!-- _class: chapter -->
+
+# Chapter´s text
+## Chapter´s subtext
+
+---
+
+# Header of a multicolumn slide
+
+<div class="multicolumn"><div>
+  
+  ## First column
+  Text.
+
+</div><div>
+
+  ## Second column
+  More text.
+
+</div><div>
+
+  ## Third column
+  Even more text.
+
+</div></div>
+
+---
+
+<!-- _class: references -->
+
+# Referencess
 ```
 
 ## Key Features in Tags (in alphabetic order)
